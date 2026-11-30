@@ -1,0 +1,8 @@
+GLOBAL SOLUTION - 3SIR
+INTEGRANTES
+Nome: Felipe Gasparetto Ohara Sato | RM: 554315
+Nome: Gabriel de Lima | RM: 99655
+Nome: Arthur Queiroz Nascimento | RM: 555245
+
+API AZURE: https://dev.azure.com/AlertaJa-GS2026/AlertaJa-GS2026-Scrum
+DOCKER HUB: https://hub.docker.com/r/felipe20051234/alertaja-api
